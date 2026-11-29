@@ -12,7 +12,7 @@ if [ -r config.txt ]; then
 fi  
 
 if [ -z "$LFS" ]; then
-  LFS=$PWD/.local/lfs
+  LFS=$PWD/build/lfs
 fi
 
 echo -n "set umask 022 and LFS location to "

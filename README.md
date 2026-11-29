@@ -14,9 +14,9 @@ you can customise the LFS variable by using this command:
 
 ```bash
 	echo LFS=/mnt/lfs > config.txt
-```	
+```
 	
-otherwise the default value will be used: `$PWD/.local/lfs`
+otherwise the default value will be used: `$PWD/build/lfs`
 
 ### 2. Sources download
 
