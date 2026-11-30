@@ -23,3 +23,7 @@ otherwise the default value will be used: `$PWD/build/lfs`
 We download the sources from <https://github.com/michele13/LFS/releases/download/r13.1-39-sysv/lfs-r31.1-39-sysv-sources.tar> rather than using the `wget-list` file because the sources fail to download sometimes. 
 
 We do this also because otherwise we would have a md5sum mismatch with the lfs-bootscripts and who knows what else.
+
+### 3. Chapter 4 - No *lfs* user
+
+Instead of creating the *lfs* user we create and empty directory at the beginning of the build and we put the startup files there.
