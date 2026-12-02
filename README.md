@@ -4,7 +4,7 @@ This branch contains the book and the build scripts of LFS-31.3-39 (sysv). This 
 
 This branch will try to follow the book as precisely as possible.
 
-The version of the packages is frozen. No updates will occur at this time
+The package versions are frozen. No updates will occur at this time
 
 ## Divergences from the book
 
