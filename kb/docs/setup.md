@@ -106,7 +106,7 @@ apk upgrade
 ### Install the requirements
 
 ```bash
-apk add git bash grep coreutils alpine-sdk bison gawk findutils diffutils m4 perl gawk texinfo sed xz python3
+apk add git bash grep coreutils alpine-sdk bison gawk findutils diffutils m4 perl gawk texinfo sed xz python3 util-linux
 
 ln -svf /bin/bash /bin/sh
 ```
