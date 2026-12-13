@@ -3,7 +3,10 @@
 set -eu
 
 if [ -r "$HOME/lfs_config.txt" ]; then
-   echo "Could not read $HOME/lfs_config.txt!"; exit 1
+   . $HOME/lfs_config.txt
+   
+else   
+    echo "Could not read $HOME/lfs_config.txt!"; exit 1 
 fi
 
 if [ -z "$LFS" ]; then
