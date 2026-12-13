@@ -22,7 +22,7 @@ if [ ! -r "$HOME/lfs_config.txt" ]; then
    read -p "Do you want to auto partition the disk $LFS_DISK? (y/N) " auto_format
    auto_format="${auto_format:-n}"
    
-   read -p "Where to mount LFS_ROOT? " LFS
+   read -p "Where to mount LFS_ROOT? (default is /mnt/lfs) " LFS
    LFS=${LFS:-/mnt/lfs}
    
 cat > $HOME/lfs_config.txt << EOF
@@ -48,6 +48,7 @@ echo "
 LFS Disk is: $LFS_DISK
 LFS EFI partition is: $LFS_EFI
 LFS root partition is: $LFS_ROOT
+LFS will be mounted in: $LFS
 "
 
 if [ "$auto_format" = "y" ] || [ "$auto_format" = "Y" ]; then
@@ -73,16 +74,5 @@ p
 w
 EOF
 
-echo "formatting EFI partition"
-mkfs.vfat -F32 -n "EFI" "$LFS_EFI"
-
-echo "formatting LFS_ROOT partition"
-mkfs.ext4 -L "LFS_ROOT" "$LFS_ROOT"
-fi
-fi
-
-read -p "Mount LFS partition when you boot the host? (Y/n) " ans
-ans=${ans:-y}
-if [ "$ans" = "Y" ] || [ "$ans" = "y" ];
-  echo "$LFS_ROOT $LFS ext4 defaults 1 1" >> /etc/fstab
-fi  
+echo "Please reboot the system"
+exit 0
