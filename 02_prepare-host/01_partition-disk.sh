@@ -9,7 +9,7 @@ set -eu
 if [ ! -r "config.txt" ]; then
    
    read -p "Which disk do you want to use to install LFS? " LFS_DISK
-   read -p "Do you want to use the entire disk for LFS? (default: n/N) " ans
+   read -p "Do you want to use the entire disk for LFS? (y/N) " ans
    ans="${ans:-n}"
    if [ "$ans" = "Y" ] || [ "$ans" = "y" ]; then
      LFS_EFI=${LFS_DISK}1
@@ -18,7 +18,7 @@ if [ ! -r "config.txt" ]; then
      read -p "Specify EFI partition: " LFS_EFI
      read -p "Specify LFS root partition: " LFS_ROOT
    fi
-   read -p "Do you want to auto partition the disk $LFS_DISK? (y/N)" auto_format
+   read -p "Do you want to auto partition the disk $LFS_DISK? (y/N) " auto_format
    auto_format="${auto_format:-n}"
    
 cat > config.txt << EOF
@@ -47,7 +47,8 @@ LFS root partition is: $LFS_ROOT
 
 if [ "$auto_format" = "y" ] || [ "$auto_format" = "Y" ]; then
 
-read -p "The data on $LFS_DISK will be destroyed! Comtinue? (y/N)"
+read -p "The data on $LFS_DISK will be destroyed! Comtinue? (y/N) " ans
+ans="${ans:-n}"
 if [ "$ans" = "Y" ] || [ "$ans" = "y" ]; then
 
 fdisk $LFS_DISK << EOF
