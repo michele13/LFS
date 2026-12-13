@@ -27,9 +27,9 @@ chmod 755 $LFS
 
 echo "Downloading sources"
 
-mkdir -v $LFS/sources
+mkdir -pv $LFS/sources
 chmod -v a+wt $LFS/sources
-cd -v $LFS/sources
+cd $LFS/sources
 
 wget -c https://github.com/michele13/LFS/releases/download/r13.1-39-sysv/lfs-r31.1-39-sysv-sources.tar
 
