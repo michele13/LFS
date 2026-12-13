@@ -88,6 +88,7 @@ EOF
 
 chmod +x run.sh
 chmod +x livecd.sh
+chmod +x lfs.sh
 ```
 
 ## 4. Install Alpine
