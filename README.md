@@ -22,3 +22,7 @@ To build LFS we use a [virtual machine] created with QEMU.
 We download the sources from <https://github.com/michele13/LFS/releases/download/r13.1-39-sysv/lfs-r31.1-39-sysv-sources.tar> rather than using the `wget-list` file because the sources fail to download sometimes. 
 
 We do this also because otherwise we would have a md5sum mismatch with the lfs-bootscripts and who knows what else.
+
+### 2. Setting Up the environment
+
+Rather then creating the files in place using the *lfs* user, we copy the files from the `skel` directory.

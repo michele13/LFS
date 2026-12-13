@@ -2,6 +2,12 @@
 
 set -eu
 
+echo "Infecting LFS variable and umask 022 into user startup files"
+if [ -r $HOME/lfs_config.txt ]; then
+   . $HOME/lfs_config.txt
+   echo "export LFS=$LFS; umask 022" | tee -a $HOME/.bashrc $HOME/.bash_profile
+fi
+
 if [ -z "$LFS" ]; then
    echo "LFS is not set!"
    exit 1
