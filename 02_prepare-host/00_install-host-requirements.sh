@@ -10,9 +10,10 @@ debian(){
 }
 
 alpine(){
+   setup-apkrepos -c
    apk update
    apk upgrade
-   apk add bash grep util-linux coreutils alpine-sdk bison gawk findutils diffutils m4 perl gawk texinfo sed xz python3
+   apk add bash grep util-linux coreutils alpine-sdk bison gawk findutils diffutils m4 perl gawk texinfo sed xz python3 shadow
    ln -svf /bin/bash /bin/sh
 }
 

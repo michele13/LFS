@@ -100,15 +100,17 @@ Run the `run.sh` script and login as root.
 Upgrade the system
 
 ```bash
+setup-apkrepos -c
 apk update
 apk upgrade
 ```
 ### Install the requirements
 
 ```bash
-apk add git bash grep coreutils alpine-sdk bison gawk findutils diffutils m4 perl gawk texinfo sed xz python3 util-linux
+apk add shadow git bash grep coreutils alpine-sdk bison gawk findutils diffutils m4 perl gawk texinfo sed xz python3 util-linux
 
 ln -svf /bin/bash /bin/sh
+
 ```
 
 ## 5. Download this repo
