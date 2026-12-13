@@ -6,6 +6,12 @@ This branch will try to follow the book as precisely as possible.
 
 The package versions are frozen. No updates will occur at this time
 
+## Setup a Host System
+
+To build LFS we use a [virtual machine] created with QEMU.
+
+[virtual machine]: kb/docs/setup.md
+
 ## Divergences from the book
 
 ### 1. Sources download
