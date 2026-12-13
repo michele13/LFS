@@ -74,5 +74,8 @@ p
 w
 EOF
 
+
 echo "Please reboot the system"
 exit 0
+fi
+fi
