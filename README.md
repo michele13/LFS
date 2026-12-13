@@ -6,6 +6,9 @@ This branch will try to follow the book as precisely as possible.
 
 The package versions are frozen. No updates will occur at this time
 
+See the current [development status](kb/notes/DEVLOG.md) of the project
+
+
 ## Setup a Host System
 
 To build LFS we use a [virtual machine] created with QEMU.
