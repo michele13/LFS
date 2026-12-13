@@ -123,7 +123,7 @@ Move into the LFS directory and checkout the version that you want (e.g `r13.1-3
 
 ```bash
 cd LFS
-git checkout r13.1-39-sysv
+git checkout -b r13.1-39-sysv origin/r13.1-39-sysv
 ```
 
 to update the repo issue:
