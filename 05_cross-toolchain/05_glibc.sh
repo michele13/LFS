@@ -21,10 +21,10 @@ esac
 
 # Some of the Glibc programs use the non-FHS-compliant /var/db directory to store their runtime data. Apply the following patch to make such programs store their runtime data in the FHS-compliant locations: 
 
-patch -Np1 -i ../glibc-fhs-1.patch
+patch -Np1 -i $LFS/sources/glibc-fhs-1.patch
 
 # Fix various issues identified after the glibc 2.44 release
-patch -Np1 -i ../glibc-2.44-upstream_fixes-4.patch
+patch -Np1 -i $LFS/sources/glibc-2.44-upstream_fixes-4.patch
 
 mkdir -v build
 cd       build
