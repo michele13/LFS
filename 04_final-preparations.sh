@@ -31,6 +31,9 @@ echo -e "4.3. Adding the LFS User \n\n"
 groupadd lfs
 useradd -s /bin/bash -g lfs -m -k /dev/null lfs
 
+# Set empty password for lfs user
+passwd -d lfs
+
 echo "Grant lfs full access to all the directories under $LFS"
 
 chown -v lfs $LFS/{usr{,/*},var,etc,tools}
