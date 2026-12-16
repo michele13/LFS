@@ -8,6 +8,7 @@ set -eu
 LFS=${LFS:-/mnt/lfs}
 LFS_TGT=${LFS_TGT:-"$(uname -m)-lfs-linux-gnu"}
 
+rm -rf $PKGNAM-$VERSION
 tar xf $LFS/sources/$PKGNAM-$VERSION.tar.*
 cd $PKGNAM-$VERSION
 
