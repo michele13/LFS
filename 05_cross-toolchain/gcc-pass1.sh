@@ -6,9 +6,6 @@ VERSION=16.2.0
 set -eu
 
 
-LFS=${LFS:-/mnt/lfs}
-LFS_TGT=${LFS_TGT:-"$(uname -m)-lfs-linux-gnu"}
-
 rm -vrf $PKGNAM-$VERSION
 tar vxf $LFS/sources/$PKGNAM-$VERSION.tar.*
 cd $PKGNAM-$VERSION
