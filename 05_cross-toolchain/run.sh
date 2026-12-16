@@ -6,6 +6,8 @@ TOP=${PWD}
 STAGE=${TOP}/stage
 WORKDIR=${LFS}/sources/cross
 
+LFS=${LFS:-/mnt/lfs}
+
 mkdir -v -p ${STAGE}
 install -v -d -o lfs -g lfs ${WORKDIR}
 install -v ${TOP}/*.sh ${WORKDIR}

@@ -16,9 +16,9 @@ cd build
 
 ../configure --prefix=$LFS/tools \
   --with-sysroot=$LFS \
-  --target=$LFS_TGT
+  --target=$LFS_TGT \
   --disable-nls \
-  --enable-gprofng=no
+  --enable-gprofng=no \
   --disable-werrror \
   --enable-new-dtags \
   --enable-default-hash-style=gnu
