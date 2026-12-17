@@ -8,7 +8,7 @@ else
    echo "Cound not find $HOME/lfs_config.txt!"; exit 1
 fi  
 
-read -p "Format $LFS_ROOT and $LFS_EFI? (y/N) "
+read -p "Format $LFS_ROOT and $LFS_EFI? (y/N) " ans
 ans=${ans:-n}
 
 if [ "$ans" = "Y" ] || [ "$ans" = "y" ]; then
