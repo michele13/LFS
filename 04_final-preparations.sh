@@ -2,7 +2,7 @@
 
 set -eu
 
-echo "Infecting LFS variable and umask 022 into user startup files"
+echo "Injecting LFS variable and umask 022 into user startup files"
 if [ -r $HOME/lfs_config.txt ]; then
    . $HOME/lfs_config.txt
    echo "export LFS=$LFS; umask 022" | tee -a $HOME/.bashrc $HOME/.bash_profile $HOME/.profilels
@@ -28,8 +28,8 @@ esac
 mkdir -pv $LFS/tools
 
 echo -e "4.3. Adding the LFS User \n\n"
-groupadd lfs
-useradd -s /bin/bash -g lfs -m -k /dev/null lfs
+groupadd lfs || true
+useradd -s /bin/bash -g lfs -m -k /dev/null lfs || true
 
 echo "Grant lfs full access to all the directories under $LFS"
 
