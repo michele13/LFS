@@ -14,7 +14,7 @@ if [ -z "$LFS" ]; then
    exit 1
 fi
 
-if [ ! mountpoint -q $LFS ]; then
+if [ ! mountpoint -q "$LFS" ]; then
    echo "LFS is not mounted";
    mkdir -pv $LFS
    mount -v $LFS_ROOT $LFS
