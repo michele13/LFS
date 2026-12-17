@@ -2,8 +2,8 @@
 
 set -eu
 
-TOP=${PWD}
-STAGE=${TOP}/stage
+TOP=${TOP:=$PWD}
+STAGE=${STAGE:=$TOP/stage}
 WORKDIR=${LFS}/sources/cross
 
 LFS=${LFS:-/mnt/lfs}
