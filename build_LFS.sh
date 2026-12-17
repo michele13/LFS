@@ -2,8 +2,8 @@
 
 set -eu
 
-export TOP=${TOP:=$PWD}
-export STAGE=${STAGE:=$TOP/stage}
+TOP=$PWD
+STAGE=$TOP/stage
 
 mkdir -v -p ${STAGE}
 
