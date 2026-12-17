@@ -1,5 +1,7 @@
 #!/bin/sh
 
+set -eu
+
 if [ -r $HOME/lfs_config.txt ]; then
    . $HOME/lfs_config.txt
 else 
