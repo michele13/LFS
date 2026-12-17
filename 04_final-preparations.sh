@@ -31,9 +31,6 @@ echo -e "4.3. Adding the LFS User \n\n"
 groupadd lfs
 useradd -s /bin/bash -g lfs -m -k /dev/null lfs
 
-# Set empty password for lfs user
-passwd -d lfs
-
 echo "Grant lfs full access to all the directories under $LFS"
 
 chown -v lfs $LFS/{usr{,/*},var,etc,tools}
@@ -43,5 +40,8 @@ esac
 
 
 echo -e "4.4. Setting Up the Environment \n\n"
+
+[ ! -e /etc/bash.bashrc ] || mv -v /etc/bash.bashrc /etc/bash.bashrc.NOUSE
+
 install -v -g lfs -o lfs -m 644 skel/bash_profile /home/lfs/.bash_profile
 install -v -g lfs -o lfs -m 644 skel/bashrc /home/lfs/.bashrc
